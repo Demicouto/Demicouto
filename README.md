@@ -1,23 +1,63 @@
-# 💫 About Me:
-🔭 I’m a Student at University of Pernambuco<br>🌱 I’m currently learning Software Development<br>
+<p align="center">
+  <a href="https://demetriocoutinho.vercel.app">
+    <img src="assets/banner.png" alt="Demétrio Coutinho — Desenvolvedor Full-Stack Júnior" width="100%">
+  </a>
+</p>
 
+<p align="center">
+  <a href="https://demetriocoutinho.vercel.app"><img alt="Portfólio" src="https://img.shields.io/badge/Portf%C3%B3lio-e00808?style=for-the-badge&logo=vercel&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/demetriocoutinho/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:contato.devetrio@gmail.com"><img alt="E-mail" src="https://img.shields.io/badge/E--mail-111111?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="https://instagram.com/eudemii"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-111111?style=for-the-badge&logo=instagram&logoColor=white"></a>
+</p>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/eudemii) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/demetriocoutinho) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:demetriorc8@gmail.com)
+## 👋 &gt;_ Olá!
 
-Conheça meus projetos e um pouco mais sobre meu trabalho:
+Que bom que você chegou até aqui... *(já estava te esperando.)*
 
-👉 [demetriocoutinho.vercel.app](https://demetriocoutinho.vercel.app)
+Sou **Demétrio Coutinho**, desenvolvedor Full-Stack Júnior de Feira Nova, Pernambuco. Tenho foco em Java, Node.js, NestJS e React, e gosto de aplicar SOLID e Clean Code no que construo.
 
+Hoje sou bolsista da **FACEPE** e desenvolvo a Mai-Dai, uma plataforma de monitoramento fotovoltaico com IA: interfaces web e APIs, integração de sensores ESP32 ao Firebase e mais de 25 testes automatizados.
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Vitest](https://img.shields.io/badge/-Vitest-252529?style=for-the-badge&logo=vitest&logoColor=FCC72B) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Demicouto&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Demicouto&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Demicouto&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## &gt;_ Sobre Mim
 
----
-[![](https://komarev.com/ghpvc/?username=Demicouto&icon=0&color=0)](https://visitcount.itsvg.in)
+- **Bacharelado em Engenharia de Software** — Universidade de Pernambuco *(em andamento)*
+- **Bolsista FACEPE · Desenvolvedor Full-Stack** — Projeto Mai-Dai *(desde out/2026)*
+- **Certificado FACEPE**
+- **Inglês intermediário (B2)** — EF SET
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## &gt;_ Projetos
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Demicouto/marie-claire-doceria-fullstack"><img src="assets/projects/marie-claire.webp" alt="Marie Claire Doceria" width="100%"></a>
+      <br><b><a href="https://github.com/Demicouto/marie-claire-doceria-fullstack">Marie Claire Doceria</a></b>
+      <br>Vitrine digital e painel administrativo para uma doceria: catálogo, carrinho e pedidos pelo WhatsApp.
+      <br><sub>Next.js · Express · PostgreSQL</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Demicouto/game-list-frontend"><img src="assets/projects/game-list.webp" alt="Game List" width="100%"></a>
+      <br><b>Game List</b> · <a href="https://github.com/Demicouto/game-list-frontend">front-end</a> · <a href="https://github.com/Demicouto/game-list-backend">back-end</a>
+      <br>Biblioteca pessoal de jogos no celular e na web, integrada às APIs da IGDB e da Steam.
+      <br><sub>React Native · Expo · NestJS · PostgreSQL</sub>
+    </td>
+  </tr>
+</table>
+
+**Outros:** [Almanaque](https://github.com/Demicouto/Projeto-Almanaque) (biblioteca em Java + PostgreSQL) · [Pet-Prime](https://github.com/Demicouto/Pet-Prime) (gestão de petshop em Java) · [BibSync](https://github.com/Demicouto/BibSync) (análise de bases `.bib`)
+
+## &gt;_ Stack
+
+- **Linguagens** — TypeScript · JavaScript · Java · SQL · HTML · CSS
+- **App** — React · React Native · Next.js · Node.js · NestJS · REST APIs
+- **Dados** — PostgreSQL · Firebase
+- **Infra** — Docker · Vercel · Git · GitHub
+- **IA** — Claude Code · Anthropic · MCP
+- **Processo** — Figma · Metodologias ágeis · SOLID · Clean Code
+
+## &gt;_ Contato
+
+Busco uma oportunidade como Desenvolvedor Full-Stack Júnior.
+
+[contato.devetrio@gmail.com](mailto:contato.devetrio@gmail.com) · [demetriocoutinho.vercel.app](https://demetriocoutinho.vercel.app) · [LinkedIn](https://www.linkedin.com/in/demetriocoutinho/)
