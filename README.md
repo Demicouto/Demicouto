@@ -51,7 +51,7 @@ Hoje sou bolsista da **FACEPE** e desenvolvo a Mai-Dai, uma plataforma de monito
 
 - **Linguagens** — TypeScript · JavaScript · Java · SQL · HTML · CSS
 - **App** — React · React Native · Next.js · Node.js · NestJS · REST APIs
-- **Dados** — PostgreSQL · Firebase
+- **Dados** — PostgreSQL · Prisma ORM · Firebase
 - **Infra** — Docker · Vercel · Git · GitHub
 - **IA** — Claude Code · Anthropic · MCP
 - **Processo** — Figma · Metodologias ágeis · SOLID · Clean Code
